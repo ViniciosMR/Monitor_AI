@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+psutil
+sqlalchemy
+psycopg[binary]
+python-dotenv
+prometheus-client
+httpx
